@@ -9,7 +9,7 @@ class DioClient {
             receiveTimeout: Duration(seconds: 15),
             headers: {
               "accept": "application/json",
-              "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI4NTI1ZTMzNWFhNTdmMzU5ZmU3N2E5M2IxMTEwMmE3ZSIsIm5iZiI6MTc5Mzc3MjY1NC4xMjksInN1YiI6IjZhZWFjYzZlMmNhY2ViZjBkYzc4ZTRmNCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.p2z6q_jVke8I_FX4JrXhrlSR5om7KGjhLTxbVhchezA",
+              "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmNGEwODc1ZGUyYzI0YTZmZWIwYzQ3MmZlNWFmYjMwOCIsIm5iZiI6MTc5NjI3MTgyNC42NTQsInN1YiI6IjZiMTBlZWQwNjdhYzkzMjU1MTkyM2NkNyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.MBRXfW_XUkN5foSW60n1-QWEYneLb9KOl0QB9TV8ro8",
             },
           ),
         )
